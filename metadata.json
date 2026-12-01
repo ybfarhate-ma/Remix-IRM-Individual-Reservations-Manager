@@ -1,0 +1,6 @@
+{
+  "name": "مدير الحجوزات الفردية IRM | Individual Reservations Manager",
+  "description": "نظام تجاري متكامل لإدارة الوساطة وإعادة بيع الحجوزات الفندقية، العقود، المخزون الليلي، طلبات الموردين، والحسابات متعددة العملات (SAR/MAD) بنمط Offline-First.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

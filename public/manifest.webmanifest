@@ -1,0 +1,33 @@
+{
+  "id": "/",
+  "name": "مدير الحجوزات الفردية IRM | Individual Reservations Manager",
+  "short_name": "IRM Pro",
+  "description": "نظام تجاري متكامل لإدارة الوساطة وإعادة بيع الحجوزات الفندقية، العقود، والمخزون الليلي بنمط Offline-First.",
+  "theme_color": "#0F1D3A",
+  "background_color": "#FAF8F5",
+  "display": "standalone",
+  "start_url": "/",
+  "scope": "/",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
